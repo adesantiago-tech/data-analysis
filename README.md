@@ -6,7 +6,7 @@
 - Docker y Docker Compose
 - Homebrew (macOS)
 
-## 🚀 Pasos para Levantar el Proyecto
+## Pasos para Levantar el Proyecto
 
 ### 1. Clonar el Repositorio
 ```bash
@@ -76,7 +76,7 @@ source .venv/bin/activate
 uvicorn app.main:app --reload --port 8001
 ```
 
-## 🌐 URLs de Acceso
+## URLs de Acceso
 
 Una vez levantado el proyecto, accede a:
 
@@ -85,14 +85,14 @@ Una vez levantado el proyecto, accede a:
 - **Health Check**: http://127.0.0.1:8001/api/v1/health
 - **Schema OpenAPI**: http://127.0.0.1:8001/api/v1/openapi.json
 
-## 🔧 Servicios Externos
+## Servicios Externos
 
 - **MinIO (Object Storage)**: http://localhost:9000
     - Usuario: `minioadmin`
     - Contraseña: `minioadmin`
 - **Redis**: `localhost:6379`
 
-## 🐛 Solución de Problemas Comunes
+## Solución de Problemas Comunes
 
 ### Error: "Address already in use"
 ```bash
@@ -130,7 +130,7 @@ export PYO3_USE_ABI3_FORWARD_COMPATIBILITY=1
 pip install -r requirements.txt
 ```
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 ```
 data_analysis/
 ├── main.py                 # Punto de entrada de FastAPI
@@ -145,7 +145,7 @@ data_analysis/
 └── tests/                # Tests automatizados
 ```
 
-## 🧪 Ejecutar Tests
+## Ejecutar Tests
 ```bash
 # Activar entorno virtual
 source .venv/bin/activate
@@ -160,11 +160,11 @@ pytest --cov=app
 pytest tests/unit/
 ```
 
-## 📊 Datos de Prueba
+## Datos de Prueba
 
 El proyecto incluye archivos CSV de ejemplo en la raíz para probar la funcionalidad de análisis de datos.
 
-## 🔄 Comandos de Desarrollo
+## Comandos de Desarrollo
 
 ```bash
 # Activar entorno virtual
@@ -183,9 +183,9 @@ docker-compose down
 docker-compose up --build -d
 ```
 
-## 📝 Notas Importantes
+## Notas Importantes
 
-- ⚠️ **macOS Users**: Los pasos de instalación de dependencias del sistema con Homebrew son críticos para evitar errores de compilación
-- 🐍 **Python 3.13**: Algunas dependencias pueden requerir configuración especial debido a la versión reciente de Python
-- 🔧 **Entorno Virtual**: Siempre activar el entorno virtual antes de trabajar con el proyecto
-- 🐳 **Docker**: Asegurar que Docker Desktop esté corriendo antes de ejecutar docker-compose
+-  **macOS Users**: Los pasos de instalación de dependencias del sistema con Homebrew son críticos para evitar errores de compilación
+-  **Python 3.13**: Algunas dependencias pueden requerir configuración especial debido a la versión reciente de Python
+-  **Entorno Virtual**: Siempre activar el entorno virtual antes de trabajar con el proyecto
+-  **Docker**: Asegurar que Docker Desktop esté corriendo antes de ejecutar docker-compose
