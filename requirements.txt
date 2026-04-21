@@ -6,7 +6,7 @@ python-multipart==0.0.9
 minio==7.2.5
 redis==5.0.4
 aiofiles==23.2.1
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 reportlab==4.2.0
 # matplotlib==3.8.4  # <-- comentar esta línea
 pydantic>=2.8.0
